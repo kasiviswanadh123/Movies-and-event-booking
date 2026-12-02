@@ -1,0 +1,116 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    /* box-sizing: Includes padding and border within the specified width and height. */
+    /* font-family: It specifies the specific font for the text. */
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+/* .main {
+    background-image: url("https://res.cloudinary.com/dt02w2vab/image/upload/v1796218452/Vintage_Cinema_Sketch_Corner_Decorations_22222_tbssal.png");
+    background-size: cover; }
+    /* background-image: It specifies the image to be used as the background for the element. */
+    /* background-size: It covers the entire height and width of the image. */
+
+
+h1 {
+    text-align: center;
+    padding: 30px;
+    color: #222;
+    /* text-align: It is used to align the text horizontally towards center within the element. */
+    /* color: It specifies the color of the text. */
+    /* padding: It provides the space between the heading and the edges of the container. */
+}
+
+.para{
+    text-align:center;
+    display:grid;
+    gap:5px;
+    /* display: It specifies how the grid items should be displayed. */
+    /* gap: It provides space between the grid items. */
+}
+
+.events-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+    /* grid-template-columns: It is used for defining the no. of columns and width of each column(4 columns with equal width) in a grid container. */
+}
+
+.event-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    margin: 20px;
+    /* overflow: It hides the overflowed content.*/
+    /* box-shadow: It adds a shadow effect to the element.*/
+    /* margin: It provides space around the element.*/
+    /* border-radius: It gives the rounded corners to the element.*/
+    /* background-color: It specifies the background color for the element. */
+
+}
+
+.event-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    /* object-fit: It covers the entire area of the image container for the specific card. */
+    /* display: It blocks the image when it goes beyond the container */
+
+}
+
+.event-info {
+    padding: 18px;
+}
+
+.event-info h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    /* font-size: It specifies the size of the font(text) for the heading. */
+    /* margin-bottom: It provides space around the heading element to the bottom with a value of 12px.*/
+}
+
+.event-info p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    /* cursor: It specifies the type of cursor to display when the mouse is over the button. */
+    /* border: It gives the button a border without */
+}
+
+button:hover {
+    background-color: #b91c2b;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .events-container {
+        grid-template-columns: repeat(2, 1fr);
+        /* grid-template-columns: It is used for defining the no. of columns and width of each column(2 columns with equal width) in a grid container. */
+    }
+}
+
+@media(max-width: 550px) {
+    .events-container {
+        grid-template-columns: 1fr;
+    }
+}

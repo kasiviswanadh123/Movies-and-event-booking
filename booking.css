@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    background-image: url("https://res.cloudinary.com/dt02w2vab/image/upload/v1796218452/Vintage_Cinema_Sketch_Corner_Decorations_22222_tbssal.png");
+    background-size: cover;
+}
+
+h1 {
+    text-align: center;
+    padding: 30px;
+    color: #222;
+}
+
+.events-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.event-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.event-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.event-info {
+    padding: 18px;
+}
+
+.event-info h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.event-info p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b91c2b;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .events-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    .events-container {
+        grid-template-columns: 1fr;
+    }
+}

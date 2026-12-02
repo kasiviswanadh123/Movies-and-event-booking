@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    /* box-sizing: Includes padding and border within the specified width and height. */
+    /* font-family: It specifies the specific font for the text. */
+}
+
+body {
+    background-color: #f5f5f5;
+}
+
+/* Movies Section */
+.movies-section {
+    padding: 40px 8%;
+    /* padding: It is used to provide a space between the content and the edges of the container(box container)[movie title and the card boundary] */
+}
+
+.heading {
+    margin-bottom: 30px;
+    /* margin: It provides space around the heading element */
+}
+
+.heading h1 {
+    font-size: 32px;
+    /* font-size: It specifies the size of the font(text) for the heading */
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #777;
+    /* color: It specifies the color of the text for the paragraph */
+}
+
+/* Movie Grid */
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    /* display: It specifies how the grid items should be displayed. */
+    /* grid-template-columns: It is used for defining the no. of columns and width of each column(4 columns with equal width) in a grid container. */
+    /* gap: It provides space between the grid items. */
+}
+
+/* Movie Card */
+.movie-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+    transition: 0.3s;
+    /* transition: It specifies the duration for the transition effect. We use this for styling smooth transitions which enhance user experience. */
+    /* overflow:  It hides the overflowed content*/
+    /* box-shadow: It is used for applying shadow effects around the cards. */
+}
+
+.movie-card:hover {
+    transform: translateY(-6px);
+    /* transform: It moves the element vertically when hovered towards the top. */
+}
+
+.movie-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    /* object-fit: It covers the entire area of the image container for the specific card. */
+}
+
+.movie-info {
+    padding: 18px;
+}
+
+.movie-info h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.genre {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.date {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.movie-info button {
+    width: 100%;
+    padding: 11px;
+    background-color: #ff4141;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    /* cursor: It specifies the type of cursor to display when the mouse is over the button. */
+}
+
+.movie-info button:hover {
+    background-color: #d92323;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .movie-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+        /* flex-direction: It specifies the direction of the flex items. */
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .movies-section {
+        padding: 25px 5%;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .movie-container {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-card img {
+        height: 380px;
+    }
+}

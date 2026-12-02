@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#281743">
+    <title>ShowDistrict | Movies, Events & Tickets</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- This is the top menu. The links here take visitors to the different pages of the website. -->
+    <header class="header" id="home">
+        <div class="nav-wrap">
+            <a class="brand" href="#home" aria-label="ShowDistrict home">
+                <img src="https://res.cloudinary.com/dt02w2vab/image/upload/v1796237787/Showza_Movies_Events_Tickets_Logo_cp3pe8.png">
+            </a>
+
+            <!-- This checkbox and label are used to open the menu on smaller screens. -->
+            <input class="menu-check" type="checkbox" id="menu-check">
+            <label class="menu-icon" for="menu-check" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </label>
+
+            <!-- Main navigation links -->
+            <nav class="nav">
+                <a class="active" href="index.html">Home</a>
+                <a href="pages/login.html">Login</a>
+                <a href="pages/movies.html">Upcoming Movies</a>
+                <a href="pages/events.html">Upcoming Events</a>
+                <a href="pages/bookings.html">My Bookings</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Main banner section with the welcome message and movie/event search box. -->
+       <section class="hero">
+
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="https://res.cloudinary.com/uemjngtn/video/upload/v1796234709/7985886-uhd_4096_2160_25fps.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-inner">
+        <div class="hero-copy">
+
+            <p class="eyebrow"><span></span> YOUR ENTERTAINMENT DESTINATION</p>
+
+            <h1>Explore<br><em>Experience</em><br> <em>Enjoy</em></h1>
+
+            <p class="hero-text">
+                Book the latest movies, live concerts, comedy shows and more — all in one place.
+            </p>
+
+            <div class="search">
+                <span class="search-symbol">⌕</span>
+                <input type="search" name="search" placeholder="Search movies, events or experiences..." aria-label="Search movies and events">
+                <button type="button">Search</button>
+            </div>
+
+        </div>
+    </div>
+</section>
+     
+
+        <!-- This section shows a few movies with their posters, ratings and booking links. -->
+        <section class="section wrap" id="movies">
+            <div class="section-head">
+                <div>
+                    <p class="kicker">NOW SHOWING</p>
+                    <h2><b>Showing Movies</b></h2>
+                    <p class="section-description">Discover movies currently playing in theatres.</p>
+                </div>
+                <a class="view-all" href="pages/movies.html">View all movies <strong>→</strong></a>
+            </div>
+
+            <!-- Movie cards are placed in this grid. Each card has a poster and basic details. -->
+            <div class="movie-grid">
+
+                <!-- Movie card: change the poster, title and details here when adding another movie. -->
+                <article class="movie-card">
+                    <div class="poster">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/e/ef/Vrushakarma_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Vrushakarma movie poster">
+                        <span class="tag">NOW SHOWING</span>
+                    </div>
+                    <div class="card-info">
+                        <div class="title-line">
+                            <h3>Vrushakarma</h3>
+                            <span class="rating">★ 8.4</span>
+                        </div>
+                        <p>Action · Thriller</p>
+                        <div class="card-foot">
+                            <small>Telugu | Tamil | Hindi | Kannada | Malayalam</small>
+                            <a href="pages/login.html">Book tickets</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Movie card: change the poster, title and details here when adding another movie. -->
+                <article class="movie-card">
+                    <div class="poster">
+                        <img src="https://cdn.district.in/movies-assets/images/cinema/_Alias-Rukmini-poster-9e3587b0-8f2b-11f1-af3a-2db36d360395.jpg" alt="Alias Rukmini movie poster">
+                        <span class="tag">NOW SHOWING</span>
+                    </div>
+                    <div class="card-info">
+                        <div class="title-line">
+                            <h3>Alias Rukmini</h3>
+                            <span class="rating">★ 8.1</span>
+                        </div>
+                        <p>Drama · Romance</p>
+                        <div class="card-foot">
+                            <small>Telugu</small>
+                            <a href="pages/login.html">Book tickets</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Movie card: change the poster, title and details here when adding another movie. -->
+                <article class="movie-card">
+                    <div class="poster">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDoz1eSzqg7zdigZcgilSGxnuh3Q6vlQKXzAsG8KhzZLckfdy4vpDcc88&s=10" alt="Legacy movie poster">
+                        <span class="tag">NOW SHOWING</span>
+                    </div>
+                    <div class="card-info">
+                        <div class="title-line">
+                            <h3>Legacy</h3>
+                            <span class="rating">★ 8.7</span>
+                        </div>
+                        <p>Action · Political Thriller · Drama</p>
+                        <div class="card-foot">
+                            <small>Telugu</small>
+                            <a href="pages/login.html">Book tickets</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Movie card: change the poster, title and details here when adding another movie. -->
+                <article class="movie-card">
+                    <div class="poster">
+                        <img src="https://m.media-amazon.com/images/M/MV5BYmI2MGRmOWUtZTg5ZS00N2RkLTg3MDgtMGFiMTEwZWRkYTIwXkEyXkFqcGc@._V1_.jpg" alt="Aakasam Lo Oka Tara movie poster">
+                        <span class="tag">NOW SHOWING</span>
+                    </div>
+                    <div class="card-info">
+                        <div class="title-line">
+                            <h3>Aakasam Lo Oka Tara</h3>
+                            <span class="rating">★ 7.9</span>
+                        </div>
+                        <p>Romantic Drama · Inspirational</p>
+                        <div class="card-foot">
+                            <small>Telugu | Malayalam | Tamil | Hindi</small>
+                            <a href="pages/login.html">Book tickets</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Movie card: change the poster, title and details here when adding another movie. -->
+                <article class="movie-card">
+                    <div class="poster">
+                        <img src="https://m.media-amazon.com/images/M/MV5BMzhmNTM4MzEtODBmZi00YmQ1LThiMzEtMWQ2YWM0YTAxOGIzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="OM movie poster">
+                        <span class="tag">NOW SHOWING</span>
+                    </div>
+                    <div class="card-info">
+                        <div class="title-line">
+                            <h3>OM</h3>
+                            <span class="rating">★ 7.8</span>
+                        </div>
+                        <p>Action · Drama · Thriller</p>
+                        <div class="card-foot">
+                            <small>Tamil | Telugu | Hindi</small>
+                            <a href="pages/login.html">Book tickets</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Movie card: change the poster, title and details here when adding another movie. -->
+                <article class="movie-card">
+                    <div class="poster">
+                        <img src="https://bollyspice.com/wp-content/uploads/2026/07/IMG_6915.jpeg" alt="Ramayana movie poster">
+                        <span class="tag">NOW SHOWING</span>
+                    </div>
+                    <div class="card-info">
+                        <div class="title-line">
+                            <h3>Ramayana</h3>
+                            <span class="rating">★ 9.2</span>
+                        </div>
+                        <p>Mythological · Action · Adventure · Drama</p>
+                        <div class="card-foot">
+                            <small>Hindi | Telugu | Tamil | Kannada | Malayalam | English</small>
+                            <a href="pages/login.html">Book tickets</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Movie card: change the poster, title and details here when adding another movie. -->
+                <article class="movie-card">
+                    <div class="poster">
+                        <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/hello-kadhal-et00522212-1791875912.jpg" alt="Hello Kadhal movie poster">
+                        <span class="tag">NEW RELEASE</span>
+                    </div>
+                    <div class="card-info">
+                        <div class="title-line">
+                            <h3>Hello Kadhal</h3>
+                            <span class="rating">★ 8.3</span>
+                        </div>
+                        <p>Comedy · Romance</p>
+                        <div class="card-foot">
+                            <small>Tamil</small>
+                            <a href="pages/login.html">Book tickets</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Movie card: change the poster, title and details here when adding another movie. -->
+                <article class="movie-card">
+                    <div class="poster">
+                        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@star-icon-202203010609.png,lx-24,ly-615,w-29,l-end:l-text,ie-OC4yLzEwICA0ODArIFZvdGVz,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end:l-image,i-discovery-catalog@@icons@@re-release-tag.png,lx-N6,t-false,lfo-top_right,w-180,l-end/et00471093-pcxztfkqne-portrait.jpg" alt="Awara movie poster">
+                        <span class="tag">COMING SOON</span>
+                    </div>
+                    <div class="card-info">
+                        <div class="title-line">
+                            <h3>Awara</h3>
+                            <span class="rating">★ 8.0</span>
+                        </div>
+                        <p>Romance · Drama · Comedy</p>
+                        <div class="card-foot">
+                            <small>Telugu | Tamil</small>
+                            <a href="pages/login.html">Book tickets</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Movie card: change the poster, title and details here when adding another movie. -->
+                <article class="movie-card">
+                    <div class="poster">
+                        <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-image,i-discovery-catalog@@icons@@like_202006280402.png,lx-24,ly-617,w-29,l-end:l-text,ie-OS4xSysgTGlrZXM%3D,fs-29,co-FFFFFF,ly-612,lx-70,pa-8_0_0_0,l-end/et00525283-ptgtdluunm-portrait.jpg" alt="Many Many Happy Returns movie poster">
+                        <span class="tag">MOST AWAITED</span>
+                    </div>
+                    <div class="card-info">
+                        <div class="title-line">
+                            <h3>Many Many Happy Returns</h3>
+                            <span class="rating">★ 8.5</span>
+                        </div>
+                        <p>Comedy · Romance</p>
+                        <div class="card-foot">
+                            <small>Telugu | Tamil</small>
+                            <a href="pages/login.html">Book tickets</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Upcoming events are displayed here with their dates, details and booking links. -->
+        <section class="events-area" id="events">
+            <div class="section wrap">
+                <div class="section-head">
+                    <div>
+                        <p class="kicker">WHAT'S HAPPENING</p>
+                        <h2>Events</h2>
+                    </div>
+                    <a class="view-all" href="pages/events.html">View all events <strong>→</strong></a>
+                </div>
+
+                <!-- Each event card shows its image, date, location and starting ticket price. -->
+                <div class="event-grid">
+
+                    <!-- Event card: copy this block to add another event to the list. -->
+                    <article class="event-card">
+                        <div class="event-photo">
+                            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U3VuLCAyMCBEZWM%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et2674d536-edfwwtqjhe-portrait.jpg" alt="Live Music Night event">
+                            <span>LIVE MUSIC</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="date"><b>18</b><small>DEC</small></div>
+                            <div class="event-copy">
+                                <h3>Live Music Night</h3>
+                                <p>Open-air concert · Hyderabad</p>
+                                <strong>From ₹799</strong>
+                            </div>
+                            <a href="pages/login.html">Book</a>
+                        </div>
+                    </article>
+
+                    <!-- Event card: copy this block to add another event to the list. -->
+                    <article class="event-card">
+                        <div class="event-photo">
+                            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxMiBEZWM%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00461172-znjlujuhrb-portrait.jpg" alt="Laugh Out Loud event">
+                            <span>STAND-UP</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="date"><b>21</b><small>DEC</small></div>
+                            <div class="event-copy">
+                                <h3>Laugh Out Loud</h3>
+                                <p>Stand-up comedy · Hyderabad</p>
+                                <strong>From ₹499</strong>
+                            </div>
+                            <a href="pages/login.html">Book</a>
+                        </div>
+                    </article>
+
+                    <!-- Event card: copy this block to add another event to the list. -->
+                    <article class="event-card">
+                        <div class="event-photo">
+                            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCA1IERlYw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00500359-rtyvguclwc-portrait.jpg" alt="Cricket Live Experience event">
+                            <span>GAME DAY</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="date"><b>27</b><small>DEC</small></div>
+                            <div class="event-copy">
+                                <h3>Cricket Live Experience</h3>
+                                <p>Stadium screening · Hyderabad</p>
+                                <strong>From ₹299</strong>
+                            </div>
+                            <a href="pages/login.html">Book</a>
+                        </div>
+                    </article>
+
+                    <!-- Event card: copy this block to add another event to the list. -->
+                    <article class="event-card">
+                        <div class="event-photo">
+                            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCA1IERlYw%3D%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/etb87n1r0u-xwuemxrwfa-portrait.jpg" alt="Culture and Colors Fest event">
+                            <span>CULTURE FEST</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="date"><b>04</b><small>JAN</small></div>
+                            <div class="event-copy">
+                                <h3>Culture & Colors Fest</h3>
+                                <p>Arts and culture · Hyderabad</p>
+                                <strong>From ₹599</strong>
+                            </div>
+                            <a href="pages/login.html">Book</a>
+                        </div>
+                    </article>
+
+                    <!-- Event card: copy this block to add another event to the list. -->
+                    <article class="event-card">
+                        <div class="event-photo">
+                            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCA1IERlYyBvbndhcmRz,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00510799-elpfsaxkmr-portrait.jpg" alt="Culture festival event">
+                            <span>CULTURE FEST</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="date"><b>10</b><small>DEC</small></div>
+                            <div class="event-copy">
+                                <h3>Culture & Colors Fest</h3>
+                                <p>Arts and culture · Hyderabad</p>
+                                <strong>From ₹599</strong>
+                            </div>
+                            <a href="pages/login.html">Book</a>
+                        </div>
+                    </article>
+
+                    <!-- Event card: copy this block to add another event to the list. -->
+                    <article class="event-card">
+                        <div class="event-photo">
+                            <img src="https://assets-in.bmscdn.com/discovery-catalog/events/tr:w-400,h-600,bg-CCCCCC,e-usm-2-2-0.5-0.008:w-400.0,h-660.0,cm-pad_resize,bg-000000,fo-top:l-text,ie-U2F0LCAxMiBEZWM%3D,fs-29,co-FFFFFF,ly-612,lx-24,pa-8_0_0_0,l-end/et00421246-ttgacmagep-portrait.jpg" alt="Culture festival event">
+                            <span>CULTURE FEST</span>
+                        </div>
+                        <div class="event-details">
+                            <div class="date"><b>24</b><small>DEC</small></div>
+                            <div class="event-copy">
+                                <h3>Culture & Colors Fest</h3>
+                                <p>Arts and culture · Hyderabad</p>
+                                <strong>From ₹599</strong>
+                            </div>
+                            <a href="pages/login.html">Book</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- This area is shown when visitors want to check their movie or event bookings. -->
+        <section class="section wrap bookings" id="bookings">
+            <div class="section-head">
+                <div>
+                    <p class="kicker">YOUR PLANS IN ONE PLACE</p>
+                    <h2>My <b>Bookings</b></h2>
+                </div>
+            </div>
+
+            <!-- This message appears when there are no bookings to display yet. -->
+            <div class="booking-empty">
+                <span class="ticket-icon">▤</span>
+                <div>
+                    <h3>Your next great experience starts here</h3>
+                    <p>Your confirmed movie and event tickets will appear here.</p>
+                </div>
+                <a href="pages/bookings.html">Explore now</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- The footer contains the website description, useful links and contact information. -->
+    <footer class="footer" id="contact">
+        <!-- Footer content is split into separate columns to keep the links organised. -->
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <img class="footer-logo-img" src="https://res.cloudinary.com/dt02w2vab/image/upload/v1796237787/Showza_Movies_Events_Tickets_Logo_cp3pe8.png" alt="ShowDistrict Logo">
+                <p>
+                    Your one-stop destination for booking movie tickets
+                    and discovering exciting events. Enjoy entertainment
+                    with just a few clicks!
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="pages/movies.html">Showing Movies</a>
+                <a href="pages/events.html">Upcoming Events</a>
+                <a href="pages/bookings.html">My Bookings</a>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <p>📍 Address: Hyderabad, Telangana, India</p>
+                <p>📞 Phone: +91 98765 43210</p>
+                <p>✉ Email: support@showdistrict.com</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Follow Us</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">YouTube</a>
+                <a href="#">Twitter</a>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

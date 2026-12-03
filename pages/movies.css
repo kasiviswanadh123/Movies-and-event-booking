@@ -1,4 +1,4 @@
-
+                                                                                                                                                                                                  
 * {
     margin: 0;
     padding: 0;
@@ -6,6 +6,7 @@
     font-family: Arial, sans-serif;
     /* box-sizing: Includes padding and border within the specified width and height. */
     /* font-family: It specifies the specific font for the text. */
+    /* margin: It provides space around the heading element */
 }
 
 body {
@@ -16,21 +17,32 @@ body {
 .movies-section {
     padding: 40px 8%;
     /* padding: It is used to provide a space between the content and the edges of the container(box container)[movie title and the card boundary] */
+    background-image: url("https://res.cloudinary.com/zc9knlgj/image/upload/v1796277957/Soft_Pink_Cinema_Event_Background.png");
+    background-size: cover;
+    /* background-image: It specifies the image to be used as the background for the element. */
+    /* background-size: It covers the entire height and width of the image. */
 }
 
 .heading {
     margin-bottom: 30px;
-    /* margin: It provides space around the heading element */
+    /* margin-bottom: It provides space around the heading element to the bottom with a value of 30px.*/
 }
 
 .heading h1 {
-    font-size: 32px;
+    font-size: 50px;
     /* font-size: It specifies the size of the font(text) for the heading */
     margin-bottom: 10px;
+    font-family: "Lobster";
+    font-weight: bold;
+    text-align: center;
+    /* font-family: It specifies the specific font for the text. */
 }
 
 .heading p {
     color: #777;
+    font-size: 20px;
+    text-align: center;
+    /* font-size: It specifies the size of the font(text) for the paragraph */
     /* color: It specifies the color of the text for the paragraph */
 }
 
@@ -54,6 +66,8 @@ body {
     /* transition: It specifies the duration for the transition effect. We use this for styling smooth transitions which enhance user experience. */
     /* overflow:  It hides the overflowed content*/
     /* box-shadow: It is used for applying shadow effects around the cards. */
+    /* border-radius: It gives the rounded corners to the element.*/
+    /* background-color: It specifies the background color for the element. */
 }
 
 .movie-card:hover {

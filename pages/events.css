@@ -1,4 +1,4 @@
-
+                                                                                                                                                                                                                                              
 * {
     margin: 0;
     padding: 0;
@@ -12,17 +12,21 @@ body {
     background-color: #f4f4f4;
 }
 
-/* .main {
-    background-image: url("https://res.cloudinary.com/dt02w2vab/image/upload/v1796218452/Vintage_Cinema_Sketch_Corner_Decorations_22222_tbssal.png");
-    background-size: cover; }
+.main {
+    background-image: url("https://res.cloudinary.com/zc9knlgj/image/upload/v1796277957/Soft_Pink_Cinema_Event_Background.png");
+    background-size: cover; 
     /* background-image: It specifies the image to be used as the background for the element. */
-    /* background-size: It covers the entire height and width of the image. */
+    /* background-size: It covers the entire height and width of the image.*/
+}
 
 
 h1 {
     text-align: center;
     padding: 30px;
     color: #222;
+    font-family: "Lobster";
+    font-size: 50px;
+    font-weight: bold;
     /* text-align: It is used to align the text horizontally towards center within the element. */
     /* color: It specifies the color of the text. */
     /* padding: It provides the space between the heading and the edges of the container. */
@@ -32,6 +36,8 @@ h1 {
     text-align:center;
     display:grid;
     gap:5px;
+    color: #777;
+    /* font-weight: It specifies the boldness of the font(text). */
     /* display: It specifies how the grid items should be displayed. */
     /* gap: It provides space between the grid items. */
 }
@@ -49,13 +55,19 @@ h1 {
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 3px 10px rgba(0,0,0,0.15);
-    margin: 20px;
+    margin: 10px;
+    transition: 0.3s;
     /* overflow: It hides the overflowed content.*/
     /* box-shadow: It adds a shadow effect to the element.*/
     /* margin: It provides space around the element.*/
     /* border-radius: It gives the rounded corners to the element.*/
     /* background-color: It specifies the background color for the element. */
 
+}
+
+.event-card:hover {
+    transform: translateY(-6px);
+    /* transform: It moves the element vertically when hovered towards the top. */
 }
 
 .event-card img {
